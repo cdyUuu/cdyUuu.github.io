@@ -67,9 +67,5 @@
 
 ![30天流量趋势](https://yy1.zddyr.top/lx/api/panel.php?key=trend_image_secret_2026&action=trend_image&days=30&t=20261126)
 
-## 关于赞赏
-
-如果觉得本音源好用，欢迎扫码赞赏支持（纯自愿）：
-<img src="https://zrcdy.dpdns.org/lx/1.png" alt="赞赏码" width="200">
 
 如果觉得有用，请给个 Star 支持一下～
